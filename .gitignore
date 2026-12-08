@@ -1,0 +1,22 @@
+# Symbol packages downloaded from the sandbox ("AL: Download symbols" recreates them)
+.alpackages/
+
+# Compiled extension packages (rebuilt on every build)
+*.app
+
+# Snapshot debugger files
+.snapshots/
+
+# Per-machine publish tracking written by the AL extension
+.vscode/rad.json
+
+# Cache and templates written by the AL Object Designer extension
+.vscode/.alcache/
+.vscode/.altemplates/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Uncomment to keep your sandbox connection settings (including the tenant ID) out of the repo
+# .vscode/launch.json

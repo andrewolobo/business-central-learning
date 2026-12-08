@@ -1,0 +1,53 @@
+CTRL + SHIFT + P
+
+Run AL: Go!
+This runs the boilerplate 
+
+Run AL: Download Symbols
+This downloads the relevant symbol packages
+
+Run AL: packages
+This packages your module/plugin
+
+
+
+F5 to Test
+
+There is a publish command in the context menu next to the AL file
+
+ERP - Enterprise Resource Planning
+
+Financial Management
+
+Supply Chain Management
+	- Supply
+	- Purchases
+	- Warehouses
+	- Inventory
+
+Manufacturing
+
+Project Management
+
+Relationship Management
+- Relationship Management - Customers
+- Service Management - Operations
+
+Business Intelligence
+Reporting
+HRM - Human Resource Management
+
+
+What's the developer view?
+
+6000 potentially customizable off the shelf objects
+
+- Visual Studio to modify existing objects or create new ones
+
+What are these Objects
+
+Tables, Table extensions, Page, Page extensions, Reports, Query
+
+Table
+
+Page - Data format

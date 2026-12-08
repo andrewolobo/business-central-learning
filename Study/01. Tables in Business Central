@@ -1,0 +1,68 @@
+Table stores data structure, validation rules, storage and retrival of the the data that is stored in the Table
+
+
+Various datatypes;
+TEXT
+DATETIME
+
+Datatypes for business Central
+https://learn.microsoft.com/en-us/dynamics365/business-central/dev-itpro/developer/methods-auto/library
+
+Shortcut tt->Enter produces a table snippet
+
+
+1 - 9,999  - base application Objects
+10000 - 49999 - Country Specific Objects
+50000 - 99999 - Customer specific objects
+100000 - 98999999 - Partner created objects
+Above 98999999 - Microsoft Terittory  
+
+table id Customer
+{
+	DataClassification = ToBeClassified;
+	
+	fields
+	{
+		field(1; MyField; Integer)
+		{
+			DataClassification = ToBeClassified
+		}
+	}
+	
+	keys
+	{
+		key(KeyField1; MyField)
+		{
+			Clustered = true;
+		}
+	}
+	
+	fieldgroups
+	{
+		
+	}
+	
+	var 
+		myInt: Integer;
+
+	trigger OnInsert()
+	begin
+
+	end;
+
+	trigger OnModify()
+	begin
+
+	end;
+
+	trigger OnDelete()
+	begin
+
+	end;
+
+	trigger OnRename()
+	begin
+
+	end;
+
+}
